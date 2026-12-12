@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230">
+<defs><filter id="fb" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+<linearGradient id="wv" x1="0" x2="1"><stop offset="0" stop-color="#3b82f6" stop-opacity="0"/><stop offset="0.3" stop-color="#3b82f6"/><stop offset="0.6" stop-color="#e0457b"/><stop offset="1" stop-color="#d4a843" stop-opacity="0"/></linearGradient>
+<clipPath id="fc"><rect width="1200" height="230" rx="20"/></clipPath></defs>
+<g clip-path="url(#fc)"><rect width="1200" height="230" fill="#0a1430"/>
+<g filter="url(#fb)"><circle cx="600" cy="280" r="220" fill="#3b82f6" opacity="0.35"><animate attributeName="r" values="200;250;200" dur="8s" repeatCount="indefinite"/></circle></g>
+<path d="M0,186 C300,162 600,210 1200,186" fill="none" stroke="url(#wv)" stroke-width="1.6" opacity="0.8"><animate attributeName="d" values="M0,186 C300,162 600,210 1200,186;M0,186 C300,210 600,162 1200,186;M0,186 C300,162 600,210 1200,186" dur="7s" repeatCount="indefinite"/></path><path d="M0,194 C300,160 600,228 1200,194" fill="none" stroke="url(#wv)" stroke-width="1.2000000000000002" opacity="0.6000000000000001"><animate attributeName="d" values="M0,194 C300,160 600,228 1200,194;M0,194 C300,228 600,160 1200,194;M0,194 C300,160 600,228 1200,194" dur="9s" repeatCount="indefinite"/></path><path d="M0,202 C300,158 600,246 1200,202" fill="none" stroke="url(#wv)" stroke-width="0.8" opacity="0.4"><animate attributeName="d" values="M0,202 C300,158 600,246 1200,202;M0,202 C300,246 600,158 1200,202;M0,202 C300,158 600,246 1200,202" dur="11s" repeatCount="indefinite"/></path></g>
+<rect x="0.5" y="0.5" width="1199" height="229" rx="20" fill="none" stroke="#1f2d57"/>
+<text x="600.0" y="62" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" fill="#d4a843" letter-spacing="2.5">GET IN TOUCH</text>
+<text x="600.0" y="116" text-anchor="middle" font-family="'Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="42" font-weight="800" fill="#f4eee1" letter-spacing="-1">Let's build something reliable.</text>
+<text x="600.0" y="154" text-anchor="middle" font-family="'Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17.5" font-weight="400" fill="#aab4cb" letter-spacing="0">Open to Software Engineering, Cloud and DevOps roles across Australia.</text>
+</svg>

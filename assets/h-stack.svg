@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92">
+<defs><linearGradient id="sw" x1="0" x2="1"><stop offset="0" stop-color="#d4a843" stop-opacity="0"/><stop offset="0.5" stop-color="#d4a843"/><stop offset="1" stop-color="#e0457b" stop-opacity="0"/></linearGradient></defs>
+<text x="0" y="66" text-anchor="start" font-family="'Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="52" font-weight="800" fill="none" stroke="#d4a843" stroke-width="1.2" stroke-opacity="0.8" letter-spacing="-2">02</text>
+<text x="96" y="34" text-anchor="start" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" fill="#d4a843" letter-spacing="2.5">TECHNOLOGY</text>
+<text x="94" y="72" text-anchor="start" font-family="'Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="34" font-weight="700" fill="#f4eee1" letter-spacing="-0.6">Capabilities</text>
+<line x1="0" y1="90" x2="1200" y2="90" stroke="#1f2d57" stroke-width="1.5"/>
+<rect x="0" y="89" width="260" height="2.5" fill="url(#sw)"><animate attributeName="x" values="-260;1200;-260" dur="9s" repeatCount="indefinite"/></rect>
+</svg>
