@@ -49,7 +49,7 @@
 
 <img src="./assets/h-projects.svg" width="100%" alt="05 — Selected projects"/>
 <br/><br/>
-<img src="./assets/projects.svg" width="100%" alt="E-Commerce Recommender, E-Farmer, Hatch System Integration, Meal Master, Mind Calc, Computer Vision R&D"/>
+<img src="./assets/projects.svg" width="100%" alt="E-Commerce Recommender, E-Farmer, 3D Power Line Drawer, Meal Master, Mind Calc, Computer Vision R&D"/>
 
 <br/><br/>
 
