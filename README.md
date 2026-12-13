@@ -10,7 +10,7 @@
 
 <br/>
 
-<img src="./assets/stats.svg" width="100%" alt="~6 years building software · 4 live systems on AWS · 75 repositories · Master's GPA 5.071/7"/>
+<img src="./assets/stats.svg" width="100%" alt="~6 years building software · 4 live systems on AWS · 75+ repositories · Master's GPA 5.071/7"/>
 
 <br/><br/>
 
